@@ -1,0 +1,1 @@
+In order to join a talk, a prompt will come up (if you saved talk-names) asking which saved talk-name you want to use. Then a window asking you for the talk-name will come up. If you selected a saved talk-name, it should appear in the input box. Type in the name of the talk you want to join (if the input box is blank), then press OK. Press Cancel to cancel the process. 
