@@ -1,0 +1,3 @@
+A prompt asking you for the new talk-name will come up. Enter the name of the talk. Then, if that talk-name already exists, Zoom Messenger will give you an error because all talks must have unique names. If the talk is created successfully, you will then be asked whether you want to save the talk-name.
+
+Note: Talk-names should be like a strong password. Zoom Messenger can remember talk names, so you can make a very complicated name without remembering it. Talk's are supposed to be unique, that's how they are identified.
