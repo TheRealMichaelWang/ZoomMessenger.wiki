@@ -1,0 +1,1 @@
+Type a message into the text box on the very bottom. Then press ENTER or click send. If you wan't to change the name that shows up when you send a message, click change name and enter your new name/alias when prompted.
