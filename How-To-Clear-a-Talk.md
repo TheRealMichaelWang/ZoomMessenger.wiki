@@ -1,0 +1,1 @@
+Join a talk first, then click Clear Talk. Wait a little bit and then the talk should be cleared.
