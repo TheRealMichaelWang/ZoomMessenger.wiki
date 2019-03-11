@@ -1,0 +1,1 @@
+Just press quit talk, and you'll be set to the way you started off when the application started.
